@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "696409200494",
+    "project_id": "lojamaryoficial-eae01",
+    "storage_bucket": "lojamaryoficial-eae01.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:696409200494:android:2195e170096bc05479937f",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWVi0bINQ_NomjGrhvf0WK7EEFSwddSPg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
